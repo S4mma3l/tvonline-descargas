@@ -4,23 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>tvOnline — Descargas</title>
-<meta name="description" content="Descarga tvOnline para Android, iPhone, macOS, Windows y Linux.">
+<meta name="description" content="Descarga tvOnline, reproductor de streaming para Android, iPhone, macOS, Windows y Linux.">
 <style>
 :root{--bg:#0a0a0f;--card:#14141c;--line:#262633;--txt:#f2f2f7;--mut:#9a9aae;--acc:#e50914}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-main{max-width:860px;margin:0 auto;padding:48px 20px 64px}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:880px;margin:0 auto;padding:48px 20px 64px}
 h1{font-size:2.2rem;margin:0 0 4px;letter-spacing:-.02em}
-.sub{color:var(--mut);margin:0 0 36px}
-h2{font-size:1.1rem;margin:32px 0 12px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.sub{color:var(--mut);margin:0 0 28px}
+h2{font-size:1.05rem;margin:36px 0 12px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
 .grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
-.card b{font-size:1.02rem}
 .card span{color:var(--mut);font-size:.88rem;flex:1}
 .btn{display:inline-block;margin-top:8px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;padding:9px 14px;border-radius:10px;text-align:center}
 .btn:hover{filter:brightness(1.12)}
-.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--mut);font-size:.92rem;margin-top:12px}
-.note b{color:var(--txt)}
+details{font-size:.78rem;color:var(--mut);margin-top:6px}
+summary{cursor:pointer}
+code{display:block;word-break:break-all;margin-top:6px;font-size:.72rem;color:#c9c9d8}
+.note,.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--mut);font-size:.93rem;margin-top:12px}
+.note b,.box b{color:var(--txt)}
+.box ul{margin:8px 0 0;padding-left:20px}
+.box li{margin:4px 0}
+pre{background:#0e0e15;border:1px solid var(--line);border-radius:10px;padding:10px 12px;overflow:auto;font-size:.8rem;color:#c9c9d8}
 footer{margin-top:40px;color:var(--mut);font-size:.82rem}
 </style>
 </head>
@@ -29,29 +34,90 @@ footer{margin-top:40px;color:var(--mut);font-size:.82rem}
 <h1>tvOnline</h1>
 <p class="sub">Reproductor de streaming para Android, iPhone, macOS, Windows y Linux. Versión 1.0.0</p>
 
+<div class="box"><b>Por qué no está en las tiendas de aplicaciones</b>
+<p>tvOnline es un reproductor neutral: no incluye canales, listas ni contenido. Tú conectas tu propio servidor o lista (Xtream Codes, M3U o portal). Aun así, App Store y Google Play restringen o rechazan con frecuencia las apps de tipo IPTV porque muchas se usan para acceder a contenido sin licencia, y no hay garantía de que esta se apruebe.</p>
+<p>Por eso se distribuye directamente desde esta página. La contrapartida es que los instaladores no pasan por la revisión de una tienda: la sección "Verifica que es real" te explica cómo comprobar que lo que descargas es exactamente lo que publicamos.</p>
+<p><b>Responsabilidad:</b> usa solo fuentes de las que tengas derecho a ver el contenido.</p></div>
+
 <h2>Android</h2>
 <div class="grid">
-<div class="card"><b>Android (recomendado)</b><span>arm64-v8a. Para casi todos los teléfonos y tablets actuales. 32 MB.</span><a class="btn" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/app-arm64-v8a-release.apk">Descargar APK</a></div>
-<div class="card"><b>Android antiguo</b><span>armeabi-v7a. Para dispositivos de 32 bits. 29 MB.</span><a class="btn" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/app-armeabi-v7a-release.apk">Descargar APK</a></div>
-<div class="card"><b>Android x86_64</b><span>Para emuladores y algunos Chromebooks. 37 MB.</span><a class="btn" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/app-x86_64-release.apk">Descargar APK</a></div>
+<div class="card"><b>Android (recomendado)</b><span>arm64-v8a. Casi todos los teléfonos y tablets actuales. 32 MB.</span>
+<a class="btn" data-key="android" data-label="APK" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/app-arm64-v8a-release.apk">Descargar APK</a>
+<details><summary>SHA-256</summary><code>app-arm64-v8a-release.apk<br>db037fae21d2e582ed3db821d2eff01cd1ba558684438729fe5a7079a022b19b</code></details></div>
+<div class="card"><b>Android antiguo</b><span>armeabi-v7a. Dispositivos de 32 bits. 29 MB.</span>
+<a class="btn" data-key="android" data-label="APK" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/app-armeabi-v7a-release.apk">Descargar APK</a>
+<details><summary>SHA-256</summary><code>app-armeabi-v7a-release.apk<br>a1fd18f83d3df8f935cd482626fe5883a9fd228038a9680fb54b6d3766b054b3</code></details></div>
+<div class="card"><b>Android x86_64</b><span>Emuladores y algunos Chromebooks. 37 MB.</span>
+<a class="btn" data-key="android" data-label="APK" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/app-x86_64-release.apk">Descargar APK</a>
+<details><summary>SHA-256</summary><code>app-x86_64-release.apk<br>ff95f235f3714c142181289c6ecaca51419909ae4967d5df24d6929c9f9f3fec</code></details></div>
 </div>
 <div class="note"><b>Instalación:</b> permite instalar apps de orígenes desconocidos para tu navegador o gestor de archivos y abre el APK.</div>
 
 <h2>iPhone</h2>
 <div class="grid">
-<div class="card"><b>iPhone / iPad (IPA sin firmar)</b><span>Se firma con tu propio Apple ID. 14 MB.</span><a class="btn" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/tvOnline-unsigned.ipa">Descargar IPA</a></div>
+<div class="card"><b>iPhone / iPad (IPA sin firmar)</b><span>Se firma con tu propio Apple ID. 14 MB.</span>
+<a class="btn" data-key="ios" data-label="IPA" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/tvOnline-unsigned.ipa">Descargar IPA</a>
+<details><summary>SHA-256</summary><code>tvOnline-unsigned.ipa<br>965dae413aa233f0868375295e2c0acdc216ef848814ba64eff850dd45c39137</code></details></div>
 </div>
-<div class="note"><b>Instalación:</b> usa AltStore, SideStore o Sideloadly con tu Apple ID. Con una cuenta gratuita la app caduca a los 7 días y hay que reinstalarla; con una cuenta de desarrollador de pago dura un año.</div>
+<div class="note"><b>Instalación:</b> usa AltStore, SideStore o Sideloadly con tu Apple ID. Con cuenta gratuita la app caduca a los 7 días y hay que reinstalarla; con cuenta de desarrollador de pago dura un año.</div>
 
 <h2>Ordenador</h2>
 <div class="grid">
-<div class="card"><b>macOS</b><span>Apple Silicon (M1 o superior). 19 MB.</span><a class="btn" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/tvOnline-macOS-arm64.zip">Descargar ZIP</a></div>
-<div class="card"><b>Windows</b><span>Windows 10 o superior, 64 bits. 34 MB.</span><a class="btn" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/tvOnline-Windows.zip">Descargar ZIP</a></div>
-<div class="card"><b>Linux</b><span>x86_64. Requiere libmpv y GTK 3. 19 MB.</span><a class="btn" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/tvOnline-Linux.tar.gz">Descargar TAR.GZ</a></div>
+<div class="card"><b>macOS</b><span>Apple Silicon (M1 o superior). 19 MB.</span>
+<a class="btn" data-key="macos" data-label="ZIP" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/tvOnline-macOS-arm64.zip">Descargar ZIP</a>
+<details><summary>SHA-256</summary><code>tvOnline-macOS-arm64.zip<br>24cd607e2194916cb7311c7cb78736fe4ba3f5071a62102e8bc4b532aa628160</code></details></div>
+<div class="card"><b>Windows</b><span>Windows 10 o superior, 64 bits. 34 MB.</span>
+<a class="btn" data-key="windows" data-label="ZIP" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/tvOnline-Windows.zip">Descargar ZIP</a>
+<details><summary>SHA-256</summary><code>tvOnline-Windows.zip<br>d246dc0286e320ec9ca3d6596ce85896ebbaafa7032a9b0051958ec78e90814c</code></details></div>
+<div class="card"><b>Linux</b><span>x86_64. Requiere libmpv y GTK 3. 19 MB.</span>
+<a class="btn" data-key="linux" data-label="TAR.GZ" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/tvOnline-Linux.tar.gz">Descargar TAR.GZ</a>
+<details><summary>SHA-256</summary><code>tvOnline-Linux.tar.gz<br>ec29d935f71d8fe335d094b4cb69812a3f047bc0c64ded2c4c3ce28c2bc95a55</code></details></div>
 </div>
-<div class="note"><b>macOS:</b> la app no está notarizada. La primera vez, haz clic derecho sobre ella, elige Abrir y confirma. <b>Windows:</b> si SmartScreen avisa, pulsa Más información y luego Ejecutar de todas formas.</div>
+<div class="note"><b>macOS:</b> la app no está notarizada; la primera vez haz clic derecho, Abrir y confirma. <b>Windows:</b> si SmartScreen avisa, pulsa Más información y Ejecutar de todas formas.</div>
 
-<footer>tvOnline es un reproductor: no incluye canales, listas ni contenido. Debes usar tu propio servidor o lista. Estas versiones no están firmadas por una tienda de aplicaciones; descárgalas solo desde esta página.</footer>
+<h2>Verifica que es real</h2>
+<div class="box">
+<p><b>1. Comprueba la huella SHA-256.</b> Cada descarga muestra su huella (desplegable "SHA-256"). Si la de tu archivo no coincide, no lo instales.</p>
+<pre>macOS / Linux:  shasum -a 256 archivo
+Windows (PowerShell):  Get-FileHash archivo -Algorithm SHA256</pre>
+<p><b>2. Qué hace la app, y qué no.</b></p>
+<ul>
+<li>En Android solo pide Internet, estado de red y biometría (para el PIN de perfil).</li>
+<li>No incluye SDK de publicidad ni de analítica.</li>
+<li>En iPhone y Android, las credenciales del servidor se guardan en el Keychain / Keystore del sistema.</li>
+<li>Se conecta únicamente al servidor que tú configuras.</li>
+</ul>
+<p><b>3. Escanéalo tú mismo.</b> Sube el archivo a <a href="https://www.virustotal.com" style="color:#fff">virustotal.com</a> antes de instalarlo.</p>
+<p><b>4. Lo que no hacemos.</b> No mostramos valoraciones ni cifras de usuarios inventadas. Las opiniones de abajo son de personas reales con cuenta de GitHub.</p>
+</div>
+
+<h2>Comentarios</h2>
+<div class="note">Para comentar necesitas una cuenta de GitHub. Cuéntanos si te funcionó, en qué dispositivo y qué mejorarías.</div>
+<script src="https://giscus.app/client.js"
+ data-repo="S4mma3l/tvonline-descargas"
+ data-repo-id="R_kgDOWXRQRQ"
+ data-category="General"
+ data-category-id="DIC_kwDOWXRQRc4DNtkv"
+ data-mapping="pathname"
+ data-strict="0"
+ data-reactions-enabled="1"
+ data-emit-metadata="0"
+ data-input-position="top"
+ data-theme="dark"
+ data-lang="es"
+ crossorigin="anonymous" async></script>
+
+<footer>tvOnline es un reproductor: no incluye canales, listas ni contenido. Estas versiones no están firmadas por una tienda; descárgalas solo desde esta página.</footer>
 </main>
+
+<script>
+// Gumroad: pega aquí la URL de cada producto. Si una clave tiene URL, el botón
+// pasa a "Comprar" y redirige a Gumroad. Si está vacía, descarga directa.
+const GUMROAD = { android: "", ios: "", macos: "", windows: "", linux: "" };
+document.querySelectorAll("a.btn[data-key]").forEach(a => {
+  const url = GUMROAD[a.dataset.key];
+  if (url) { a.href = url; a.textContent = "Comprar en Gumroad"; a.rel = "noopener"; }
+});
+</script>
 </body>
 </html>
