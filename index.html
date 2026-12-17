@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tvOnline — Descargas</title>
+<meta name="description" content="Descarga tvOnline para Android, iPhone, macOS, Windows y Linux.">
+<style>
+:root{--bg:#0a0a0f;--card:#14141c;--line:#262633;--txt:#f2f2f7;--mut:#9a9aae;--acc:#e50914}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:2.2rem;margin:0 0 4px;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:0 0 36px}
+h2{font-size:1.1rem;margin:32px 0 12px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.card b{font-size:1.02rem}
+.card span{color:var(--mut);font-size:.88rem;flex:1}
+.btn{display:inline-block;margin-top:8px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;padding:9px 14px;border-radius:10px;text-align:center}
+.btn:hover{filter:brightness(1.12)}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--mut);font-size:.92rem;margin-top:12px}
+.note b{color:var(--txt)}
+footer{margin-top:40px;color:var(--mut);font-size:.82rem}
+</style>
+</head>
+<body>
+<main>
+<h1>tvOnline</h1>
+<p class="sub">Reproductor de streaming para Android, iPhone, macOS, Windows y Linux. Versión 1.0.0</p>
+
+<h2>Android</h2>
+<div class="grid">
+<div class="card"><b>Android (recomendado)</b><span>arm64-v8a. Para casi todos los teléfonos y tablets actuales. 32 MB.</span><a class="btn" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/app-arm64-v8a-release.apk">Descargar APK</a></div>
+<div class="card"><b>Android antiguo</b><span>armeabi-v7a. Para dispositivos de 32 bits. 29 MB.</span><a class="btn" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/app-armeabi-v7a-release.apk">Descargar APK</a></div>
+<div class="card"><b>Android x86_64</b><span>Para emuladores y algunos Chromebooks. 37 MB.</span><a class="btn" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/app-x86_64-release.apk">Descargar APK</a></div>
+</div>
+<div class="note"><b>Instalación:</b> permite instalar apps de orígenes desconocidos para tu navegador o gestor de archivos y abre el APK.</div>
+
+<h2>iPhone</h2>
+<div class="grid">
+<div class="card"><b>iPhone / iPad (IPA sin firmar)</b><span>Se firma con tu propio Apple ID. 14 MB.</span><a class="btn" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/tvOnline-unsigned.ipa">Descargar IPA</a></div>
+</div>
+<div class="note"><b>Instalación:</b> usa AltStore, SideStore o Sideloadly con tu Apple ID. Con una cuenta gratuita la app caduca a los 7 días y hay que reinstalarla; con una cuenta de desarrollador de pago dura un año.</div>
+
+<h2>Ordenador</h2>
+<div class="grid">
+<div class="card"><b>macOS</b><span>Apple Silicon (M1 o superior). 19 MB.</span><a class="btn" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/tvOnline-macOS-arm64.zip">Descargar ZIP</a></div>
+<div class="card"><b>Windows</b><span>Windows 10 o superior, 64 bits. 34 MB.</span><a class="btn" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/tvOnline-Windows.zip">Descargar ZIP</a></div>
+<div class="card"><b>Linux</b><span>x86_64. Requiere libmpv y GTK 3. 19 MB.</span><a class="btn" href="https://mltdegusepgyvniqsock.supabase.co/storage/v1/object/public/downloads/tvOnline-Linux.tar.gz">Descargar TAR.GZ</a></div>
+</div>
+<div class="note"><b>macOS:</b> la app no está notarizada. La primera vez, haz clic derecho sobre ella, elige Abrir y confirma. <b>Windows:</b> si SmartScreen avisa, pulsa Más información y luego Ejecutar de todas formas.</div>
+
+<footer>tvOnline es un reproductor: no incluye canales, listas ni contenido. Debes usar tu propio servidor o lista. Estas versiones no están firmadas por una tienda de aplicaciones; descárgalas solo desde esta página.</footer>
+</main>
+</body>
+</html>
