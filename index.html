@@ -113,7 +113,13 @@ Windows (PowerShell):  Get-FileHash archivo -Algorithm SHA256</pre>
 <script>
 // Gumroad: pega aquí la URL de cada producto. Si una clave tiene URL, el botón
 // pasa a "Comprar" y redirige a Gumroad. Si está vacía, descarga directa.
-const GUMROAD = { android: "", ios: "", macos: "", windows: "", linux: "" };
+const GUMROAD = {
+  android: "https://sammal4.gumroad.com/l/tyqusn",
+  ios: "https://sammal4.gumroad.com/l/qxwwb",
+  macos: "https://sammal4.gumroad.com/l/agilws",
+  windows: "https://sammal4.gumroad.com/l/jjqzft",
+  linux: "https://sammal4.gumroad.com/l/tidibu"
+};
 document.querySelectorAll("a.btn[data-key]").forEach(a => {
   const url = GUMROAD[a.dataset.key];
   if (url) { a.href = url; a.textContent = "Comprar en Gumroad"; a.rel = "noopener"; }
